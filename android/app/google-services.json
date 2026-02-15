@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "91741265344",
+    "firebase_url": "https://loginsignup-3a260-default-rtdb.firebaseio.com",
+    "project_id": "loginsignup-3a260",
+    "storage_bucket": "loginsignup-3a260.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91741265344:android:fb3ca485766987bb183c25",
+        "android_client_info": {
+          "package_name": "com.example.demoapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC18d_y_r5S-roZ9VGh4y2hcp0MTVT3mbI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
